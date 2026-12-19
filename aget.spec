@@ -23,7 +23,7 @@ than one connection to download a file from their server.
 
 %prep
 %setup -q
-%patch1 -p0
+%patch 1 -p0
 
 %build
 %{make}
